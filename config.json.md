@@ -1,6 +1,6 @@
 working progress !!
 
-```json
+```js
 {
   "background": "https://raw.githubusercontent.com/LeGitHubDeTai/AnimeBack/main/images/paysage/river.gif", //DO NOT TOUCH
   "first": false, //DO NOT TOUCH
