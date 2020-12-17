@@ -1,5 +1,3 @@
-working progress !!
-
 ```js
 {
   "background": "DIRS/river.gif", //DO NOT TOUCH | it's your current wallpaper
