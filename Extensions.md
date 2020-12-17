@@ -1,3 +1,17 @@
-## English
+## <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/joypixels/257/flag-united-kingdom_1f1ec-1f1e7.png" width="2%"> ENGLISH
+Welcome to the Extensions page!
 
-## Français
+you have several extensions available in the software:
+- Clock
+- GetFPS
+
+you can create your own extensions
+
+## <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/joypixels/257/flag-france_1f1eb-1f1f7.png" width="2%"> FRANÇAIS
+Bienvenue sur la page Extensions!
+
+vous avez plusieurs extension disponible dans le logiciel:
+- Clock
+- GetFPS
+
+vous pouvez crée vos propre extensions
