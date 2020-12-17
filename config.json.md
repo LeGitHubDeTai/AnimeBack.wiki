@@ -2,12 +2,12 @@ working progress !!
 
 ```js
 {
-  "background": "https://raw.githubusercontent.com/LeGitHubDeTai/AnimeBack/main/images/paysage/river.gif", //DO NOT TOUCH
-  "first": false, //DO NOT TOUCH
+  "background": "DIRS/river.gif", //DO NOT TOUCH it's your current wallpaper
+  "first": false, //DO NOT TOUCH for open option window if you first use
   "custom_files": [
-     //DO NOT TOUCH
+     //DO NOT TOUCH all your custom files loading in app
   ],
-  "last": "3.3.2" //DO NOT TOUCH,
+  "last": "3.3.2", //DO NOT TOUCH your current version
   "timeOnActive": 5000, //OPTIONAL default: 5000
   "maxFPS": 60 //OPTIONAL default: 60
 }
