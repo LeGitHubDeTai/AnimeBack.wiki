@@ -5,6 +5,7 @@
   "custom_files": [],//DO NOT TOUCH | all your custom files loading in app
   "last": "3.3.2", //DO NOT TOUCH | your current version
   "extend_delete": [], //DO NOT TOUCH | if you have remove an extension
+  "extend_unload": [], //DO NOT TOUCH | if you have unloaded an extension
   "timeOnActive": 5000, //OPTIONAL default: 5000
   "maxFPS": 60 //OPTIONAL default: 60
 }
