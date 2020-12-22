@@ -1,6 +1,7 @@
 ```js
 {
   "background": "DIRS/river.gif", //DO NOT TOUCH | it's your current wallpaper
+  "json_interact": "",//DO NOT TOUCH | load json interact
   "first": false, //DO NOT TOUCH | for open option window if you first use
   "custom_files": [],//DO NOT TOUCH | all your custom files loading in app
   "last": "3.3.2", //DO NOT TOUCH | your current version
