@@ -1,2 +1,2 @@
-[English](#-english)
+[English](#-english) <br/>
 [Français](#-franÇais)
