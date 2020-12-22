@@ -1,1 +1,3 @@
+<p align="center">
 - © Tai Studio 2020 -
+</p>
