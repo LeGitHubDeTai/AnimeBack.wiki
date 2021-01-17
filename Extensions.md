@@ -117,8 +117,8 @@ console.log(ExtensionAPI);
 //     },
 //     screen: {},
 //     dir: {
-//       folder: 'C:/Users/Cyril/AppData/Roaming/.AnimeBack/extensions/extension-name',
-//       config: 'C:/Users/Cyril/AppData/Roaming/.AnimeBack/extensions/.config/Extension Name'
+//       folder: 'C:/Users/Tai/AppData/Roaming/.AnimeBack/extensions/extension-name',
+//       config: 'C:/Users/Tai/AppData/Roaming/.AnimeBack/extensions/.config/Extension Name'
 //     }
 // }
 ```
