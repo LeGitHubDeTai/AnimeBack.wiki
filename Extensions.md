@@ -20,6 +20,7 @@ vous pouvez crée vos propre extensions
 
 ### Sommaire :
 - Hiérarchie du dossier de l'extension
+- fichier extension.json
 - Cree une fenêtre
 
 ### Hiérarchie du dossier de l'extension
@@ -36,4 +37,14 @@ voici comment organiser votre dossier pour crée votre extension !
    |    |    |->main.js
    |    |    |->icon.png
    |
+```
+
+### fichier extension.json
+```json
+{
+    "name": "Extension Name",
+    "author": "Tai Studio",
+    "version": "1.2.0",
+    "main": "main.js"
+}
 ```
