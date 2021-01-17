@@ -16,7 +16,7 @@ vous avez plusieurs extension disponible dans le logiciel:
 
 vous pouvez crée vos propre extensions
 
-## comment faire ?
+## Comment faire ?
 
 ### Sommaire :
 - Hiérarchie du dossier de l'extension
@@ -33,6 +33,19 @@ voici comment organiser votre dossier pour crée votre extension !
    |->extensions
    |    |
    |    |->extension-name
+   |    |    |
+   |    |    |->pages
+   |    |    |    |
+   |    |    |    |->css
+   |    |    |    |    |
+   |    |    |    |    |->index.css
+   |    |    |    |
+   |    |    |    |->js
+   |    |    |    |    |
+   |    |    |    |    |->index.js
+   |    |    |    |
+   |    |    |    |->index.html
+   |    |    |    |
    |    |    |
    |    |    |->extension.json
    |    |    |->main.js
@@ -82,5 +95,5 @@ vous pouvez crée des fenêtre personnalise pour votre menu options ou autre !
 ```js
 ExtensionAPI["ExtensionKit"].createWindow("Fichier HTML", "URL", "width", "height", "frame", "autoHideMenuBar", "resize", "nodeIntegration", "skipTaskbar", "iconFile", "alwaysOnTop", "BackgroundColor", "transparent", "Pos");
 //Exemple
-ExtensionAPI["ExtensionKit"].createWindow(ExtensionAPI["dir"].folder + "/pages/options.html", null, 640, 480, true, true, false, true, false, ExtensionAPI["dir"].folder + "/icon.png");
+ExtensionAPI["ExtensionKit"].createWindow(ExtensionAPI["dir"].folder + "/pages/index.html", null, 640, 480, true, true, false, true, false, ExtensionAPI["dir"].folder + "/icon.png");
 ```
