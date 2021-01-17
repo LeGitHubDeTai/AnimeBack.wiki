@@ -24,6 +24,7 @@ vous pouvez crée vos propre extensions
 [- fichier main.js](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#fichier-mainjs) <br/>
 [- ExtensionAPI](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#extensionapi) <br/>
 [- Cree une fenêtre](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#cree-une-fen%C3%AAtre) <br/>
+[- Ajouter au menu Tray](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#cree-une-fen%C3%AAtre) <br/>
 
 ### Hiérarchie du dossier de l'extension
 
@@ -143,3 +144,5 @@ ExtensionAPI["ExtensionKit"].createWindow("Fichier HTML", "URL", "width", "heigh
 ExtensionAPI["ExtensionKit"].createWindow(ExtensionAPI["dir"].folder + "/pages/index.html", null, 640, 480, true, true, false, true, false, ExtensionAPI["dir"].folder + "/icon.png");
 ```
 [Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+
+### Ajouter au menu Tray
