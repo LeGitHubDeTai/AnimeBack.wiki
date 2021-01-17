@@ -50,7 +50,7 @@ voici comment organiser votre dossier pour crée votre extension !
    |    |    |->extension.json
    |    |    |->main.js
    |    |    |->icon.png
-   |
+   |    |    |
 ```
 [Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
 
