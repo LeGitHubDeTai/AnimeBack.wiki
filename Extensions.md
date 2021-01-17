@@ -57,7 +57,7 @@ voici comment organiser votre dossier pour crée votre extension !
 c'est dans le fichier extension.json que vous devez renseigner le nom du fichier `main.js`
 ```json
 {
-    "name": "Extension Name",
+    "name": "Example Extension",
     "author": "Tai Studio",
     "version": "1.0.0",
     "main": "main.js"
