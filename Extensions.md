@@ -40,6 +40,7 @@ voici comment organiser votre dossier pour crée votre extension !
 ```
 
 ### fichier extension.json
+c'est dans le fichier extension.json que vous devez renseigner le nom du fichier `main.js`
 ```json
 {
     "name": "Extension Name",
