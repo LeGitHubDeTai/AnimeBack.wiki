@@ -62,12 +62,19 @@ module.exports = {
 
 ### ExtensionAPI
 ```js
-ExtensionAPI['ExtensionKit'];   //utile pour les fonctions principales
+ExtensionAPI['ExtensionKit'];   //expliquer plus bas
 ExtensionAPI['ipcMain'];        //
 ExtensionAPI['screen'];         //
 ExtensionAPI['dir'];            //
 ExtensionAPI['dir']['folder'];  //renvoie le lien vers le dossier de votre extension
 ExtensionAPI['dir']['config'];  //renvoie le lien vers le dossier config de votre extension
+```
+
+### ExtensionAPI['ExtensionKit']
+```js
+ExtensionAPI['ExtensionKit'].createWindow();
+ExtensionAPI['ExtensionKit'].Tray();
+ExtensionAPI['ExtensionKit'].wallpaperExtend();
 ```
 
 ### Cree une fenêtre
