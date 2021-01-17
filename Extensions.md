@@ -78,9 +78,7 @@ module.exports = {
 ExtensionAPI['ExtensionKit'];   //expliquer plus bas
 ExtensionAPI['ipcMain'];        //
 ExtensionAPI['screen'];         //
-ExtensionAPI['dir'];            //
-ExtensionAPI['dir']['folder'];  //renvoie le lien vers le dossier de votre extension
-ExtensionAPI['dir']['config'];  //renvoie le lien vers le dossier config de votre extension
+ExtensionAPI['dir'];            //renvoie les dossier de votre extension
 ```
 
 ```js
