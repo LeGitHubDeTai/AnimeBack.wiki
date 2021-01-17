@@ -21,3 +21,19 @@ vous pouvez crée vos propre extensions
 ### Sommaire :
 - Hiérarchie du dossier de l'extension
 - Cree une fenêtre
+
+### Hiérarchie du dossier de l'extension
+
+voici comment organiser votre dossier pour crée votre extension !
+```
+.AnimeBack
+   |
+   |->extensions
+   |    |
+   |    |->extension-name
+   |    |    |
+   |    |    |->extension.json
+   |    |    |->main.js
+   |    |    |->icon.png
+   |
+```
