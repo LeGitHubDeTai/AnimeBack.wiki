@@ -19,4 +19,5 @@ vous pouvez crée vos propre extensions
 ## comment faire ?
 
 ### Sommaire :
+- Hiérarchie du dossier de l'extension
 - Cree une fenêtre
