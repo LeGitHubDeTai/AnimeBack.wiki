@@ -59,7 +59,7 @@ c'est dans le fichier extension.json que vous devez renseigner le nom du fichier
 {
     "name": "Extension Name",
     "author": "Tai Studio",
-    "version": "1.2.0",
+    "version": "1.0.0",
     "main": "main.js"
 }
 ```
