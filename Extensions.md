@@ -83,6 +83,46 @@ ExtensionAPI['dir']['folder'];  //renvoie le lien vers le dossier de votre exten
 ExtensionAPI['dir']['config'];  //renvoie le lien vers le dossier config de votre extension
 ```
 
+```js
+console.log(ExtensionAPI);
+//renvoie
+// {
+//     ExtensionKit: {
+//       main: [Function: main],
+//       createWindow: [Function: createWindow],
+//       Tray: [Function: Tray],
+//       reloadTray: [Function: reloadTray],
+//       wallpaperExtend: [Function: wallpaperExtend]
+//     },
+//     ipcMain: IpcMainImpl {
+//       _events: [Object: null prototype] {
+//         error: [Function],
+//         __ELECTRON_LOG_IPC_default__: [Function],
+//         changebg: [Function],
+//         optionCustom: [Function],
+//         optionCustomURL: [Function],
+//         optionCustomDelete: [Function],
+//         optionOpenFolderExtensions: [Function],
+//         downloadExtension: [Function],
+//         removeExtension: [Function],
+//         unloadExtension: [Function],
+//         optionClock: [Function]
+//       },
+//       _eventsCount: 11,
+//       _maxListeners: undefined,
+//       _invokeHandlers: Map {},
+//       handle: [Function],
+//       handleOnce: [Function],
+//       [Symbol(kCapture)]: false
+//     },
+//     screen: {},
+//     dir: {
+//       folder: 'C:/Users/Cyril/AppData/Roaming/.AnimeBack/extensions/extension-name',
+//       config: 'C:/Users/Cyril/AppData/Roaming/.AnimeBack/extensions/.config/Extension Name'
+//     }
+// }
+```
+
 ### ExtensionAPI['ExtensionKit']
 ```js
 ExtensionAPI['ExtensionKit'].createWindow();
