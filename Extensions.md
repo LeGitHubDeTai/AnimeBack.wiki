@@ -62,12 +62,12 @@ module.exports = {
 
 ### ExtensionAPI
 ```js
-ExtensionAPI['ExtensionKit'];
-ExtensionAPI['ipcMain'];
-ExtensionAPI['screen'];
-ExtensionAPI['dir'];
-ExtensionAPI['dir']['folder'];
-ExtensionAPI['dir']['config'];
+ExtensionAPI['ExtensionKit'];   //utile pour les fonctions principales
+ExtensionAPI['ipcMain'];        //
+ExtensionAPI['screen'];         //
+ExtensionAPI['dir'];            //
+ExtensionAPI['dir']['folder'];  //renvoie le lien vers le dossier de votre extension
+ExtensionAPI['dir']['config'];  //renvoie le lien vers le dossier config de votre extension
 ```
 
 ### Cree une fenêtre
