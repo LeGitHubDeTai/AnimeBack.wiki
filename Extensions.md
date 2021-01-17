@@ -59,3 +59,21 @@ module.exports = {
     }
 }
 ```
+
+### ExtensionAPI
+```js
+ExtensionAPI['ExtensionKit'];
+ExtensionAPI['ipcMain'];
+ExtensionAPI['screen'];
+ExtensionAPI['dir'];
+ExtensionAPI['dir']['folder'];
+ExtensionAPI['dir']['config'];
+```
+
+### Cree une fenêtre
+vous pouvez crée des fenêtre personnalise pour votre menu options ou autre !
+```js
+ExtensionAPI["ExtensionKit"].createWindow("Fichier HTML", "URL", "width", "height", "frame", "autoHideMenuBar", "resize", "nodeIntegration", "skipTaskbar", "iconFile", "alwaysOnTop", "BackgroundColor", "transparent", "Pos");
+//Exemple
+ExtensionAPI["ExtensionKit"].createWindow(ExtensionAPI["dir"].folder + "/pages/options.html", null, 640, 480, true, true, false, true, false, ExtensionAPI["dir"].folder + "/icon.png");
+```
