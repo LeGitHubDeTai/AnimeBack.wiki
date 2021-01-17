@@ -52,6 +52,7 @@ voici comment organiser votre dossier pour crée votre extension !
    |    |    |->icon.png
    |
 ```
+[Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
 
 ### fichier extension.json
 c'est dans le fichier extension.json que vous devez renseigner le nom du fichier `main.js`
@@ -63,6 +64,8 @@ c'est dans le fichier extension.json que vous devez renseigner le nom du fichier
     "main": "main.js"
 }
 ```
+[Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+
 ### fichier main.js
 dans votre fichier `main.js` vous devez **obligatoirement** avoir la fonction main 
 ```js
@@ -72,6 +75,7 @@ module.exports = {
     }
 }
 ```
+[Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
 
 ### ExtensionAPI
 ```js
@@ -120,6 +124,7 @@ console.log(ExtensionAPI);
 //     }
 // }
 ```
+[Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
 
 ### ExtensionAPI['ExtensionKit']
 ```js
@@ -127,6 +132,7 @@ ExtensionAPI['ExtensionKit'].createWindow();
 ExtensionAPI['ExtensionKit'].Tray();
 ExtensionAPI['ExtensionKit'].wallpaperExtend();
 ```
+[Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
 
 ### Cree une fenêtre
 vous pouvez crée des fenêtre personnalise pour votre menu options ou autre !
@@ -135,3 +141,4 @@ ExtensionAPI["ExtensionKit"].createWindow("Fichier HTML", "URL", "width", "heigh
 //Exemple
 ExtensionAPI["ExtensionKit"].createWindow(ExtensionAPI["dir"].folder + "/pages/index.html", null, 640, 480, true, true, false, true, false, ExtensionAPI["dir"].folder + "/icon.png");
 ```
+[Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
