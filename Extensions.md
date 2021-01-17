@@ -21,6 +21,7 @@ vous pouvez crée vos propre extensions
 ### Sommaire :
 - Hiérarchie du dossier de l'extension
 - fichier extension.json
+- fichier main.js
 - Cree une fenêtre
 
 ### Hiérarchie du dossier de l'extension
@@ -49,3 +50,5 @@ c'est dans le fichier extension.json que vous devez renseigner le nom du fichier
     "main": "main.js"
 }
 ```
+### fichier main.js
+dans votre fichier `main.js` vous devez **obligatoirement** avoir la fonction main 
