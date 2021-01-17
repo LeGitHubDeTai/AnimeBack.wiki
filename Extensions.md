@@ -22,7 +22,7 @@ vous pouvez crée vos propre extensions
 [- Hiérarchie du dossier de l'extension](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#hi%C3%A9rarchie-du-dossier-de-lextension) <br/>
 [- fichier extension.json](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#fichier-extensionjson) <br/>
 [- fichier main.js](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#fichier-mainjs) <br/>
-[- fichier icon.png](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#fichier-mainjs) <br/>
+[- fichier icon.png](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#fichier-iconpng) <br/>
 [- ExtensionAPI](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#extensionapi) <br/>
 [- Cree une fenêtre](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#cree-une-fen%C3%AAtre) <br/>
 [- Ajouter au menu Tray](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#ajouter-au-menu-tray) <br/>
