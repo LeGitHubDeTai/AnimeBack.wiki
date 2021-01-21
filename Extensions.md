@@ -161,6 +161,8 @@ ExtensionAPI["ExtensionKit"].Tray("Example Extension", [{label: 'OTHERS',type: '
 
 ### Changer de fond d'écran
 ```js
+//arg = url/path
+//arg1 = screen number
 ExtensionAPI["ExtensionKit"].changeWallpaper(arg, arg1);
 ```
 [Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
