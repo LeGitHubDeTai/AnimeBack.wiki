@@ -26,7 +26,7 @@ vous pouvez crée vos propre extensions
 [- ExtensionAPI](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#extensionapi) <br/>
 [- Cree une fenêtre](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#cree-une-fen%C3%AAtre) <br/>
 [- Ajouter au menu Tray](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#ajouter-au-menu-tray) <br/>
-[- Changer de fond d'écran](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#ajouter-au-menu-tray) <br/>
+[- Changer de fond d'écran](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#changer-de-fond-d%C3%A9cran) <br/>
 
 ### Hiérarchie du dossier de l'extension
 
