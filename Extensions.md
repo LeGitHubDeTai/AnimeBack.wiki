@@ -26,6 +26,7 @@ vous pouvez crée vos propre extensions
 [- ExtensionAPI](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#extensionapi) <br/>
 [- Cree une fenêtre](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#cree-une-fen%C3%AAtre) <br/>
 [- Ajouter au menu Tray](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#ajouter-au-menu-tray) <br/>
+[- Changer de fond d'écran](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#ajouter-au-menu-tray) <br/>
 
 ### Hiérarchie du dossier de l'extension
 
@@ -156,4 +157,8 @@ ExtensionAPI["ExtensionKit"].Tray("Example Extension", [{label: 'OTHERS',type: '
    console.log('Hello Wordl !');
 }}]);
 ```
+[Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+
+### Changer de fond d'écran
+
 [Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
