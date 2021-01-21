@@ -160,5 +160,7 @@ ExtensionAPI["ExtensionKit"].Tray("Example Extension", [{label: 'OTHERS',type: '
 [Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
 
 ### Changer de fond d'écran
-
+```js
+ExtensionAPI["ExtensionKit"].changeWallpaper(arg, arg1);
+```
 [Sommaire](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
