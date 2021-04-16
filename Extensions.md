@@ -47,7 +47,7 @@ here's how to organize your folder to create your extension!
    |    |    |->icon.png
    |    |    |
 ```
-[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#summary-) 
 
 ### file extension.json
 you must enter the name of the `main.js` file in the extension.json file
@@ -59,7 +59,7 @@ you must enter the name of the `main.js` file in the extension.json file
     "main": "main.js"
 }
 ```
-[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#summary-) 
 
 ### file main.js
 in your `main.js` file you must **obligatorily** have the main function
@@ -70,12 +70,12 @@ module.exports = {
     }
 }
 ```
-[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#summary-) 
 
 ### file icon.png
 this file must be 16x16px to be compatible with AnimeBack
 
-[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#summary-) 
 
 ### ExtensionAPI
 ```js
@@ -124,7 +124,7 @@ console.log(ExtensionAPI);
 //     }
 // }
 ```
-[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#summary-) 
 
 ### ExtensionAPI['ExtensionKit']
 ```js
@@ -132,7 +132,7 @@ ExtensionAPI['ExtensionKit'].createWindow();
 ExtensionAPI['ExtensionKit'].Tray();
 ExtensionAPI['ExtensionKit'].wallpaperExtend();
 ```
-[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#summary-) 
 
 ### Create a window
 you can create custom windows for your options menu or other!
@@ -141,7 +141,7 @@ ExtensionAPI["ExtensionKit"].createWindow("HTML file", "URL", "width", "height",
 //Example
 ExtensionAPI["ExtensionKit"].createWindow(ExtensionAPI["dir"].folder + "/pages/index.html", null, 640, 480, true, true, false, true, false, ExtensionAPI["dir"].folder + "/icon.png");
 ```
-[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#summary-) 
 
 ### Add to Tray menu
 ```js
@@ -149,7 +149,7 @@ ExtensionAPI["ExtensionKit"].Tray("Example Extension", [{label: 'OTHERS',type: '
    console.log('Hello Wordl !');
 }}]);
 ```
-[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#summary-) 
 
 ### Change wallpaper
 ```js
@@ -157,7 +157,7 @@ ExtensionAPI["ExtensionKit"].Tray("Example Extension", [{label: 'OTHERS',type: '
 //arg1 = screen number
 ExtensionAPI["ExtensionKit"].changeWallpaper(arg, arg1);
 ```
-[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#sommaire-) 
+[Summary](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#summary-) 
 
 # <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/joypixels/257/flag-france_1f1eb-1f1f7.png" width="2%"> FRANÇAIS
 Bienvenue sur la page Extensions!
