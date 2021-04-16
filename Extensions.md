@@ -10,14 +10,14 @@ you can create your own extensions
 ## How to do ?
 
 ### Summary :
-[- Extension folder hierarchy](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#Extension folder hierarchy) <br/>
-[- file extension.json](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#fichier-extensionjson) <br/>
-[- file main.js](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#fichier-mainjs) <br/>
-[- file icon.png](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#fichier-iconpng) <br/>
-[- ExtensionAPI](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#extensionapi) <br/>
-[- Create a window](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#cree-une-fen%C3%AAtre) <br/>
-[- Add to Tray menu](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#ajouter-au-menu-tray) <br/>
-[- Change wallpaper](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#changer-de-fond-d%C3%A9cran) <br/>
+[- Extension folder hierarchy](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#extension-folder-hierarchy) <br/>
+[- file extension.json](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#file-extensionjson) <br/>
+[- file main.js](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#file-mainjs) <br/>
+[- file icon.png](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#file-iconpng) <br/>
+[- ExtensionAPI](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#extensionapiextensionkit) <br/>
+[- Create a window](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#create-a-window) <br/>
+[- Add to Tray menu](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#add-to-tray-menu) <br/>
+[- Change wallpaper](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#change-wallpaper) <br/>
 
 ### Extension folder hierarchy
 
