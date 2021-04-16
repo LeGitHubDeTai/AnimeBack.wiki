@@ -1,9 +1,9 @@
 [English](#-english) <br/>
-[[EN] Config.json](https://github.com/LeGitHubDeTai/AnimeBack/wiki/config.json)<br/>
-[[EN] Download](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Download)<br/>
-[[EN] Extensions](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions)<br/>
+[[EN] Config.json](https://github.com/LeGitHubDeTai/AnimeBack/wiki/config.json#-english)<br/>
+[[EN] Download](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Download#-english)<br/>
+[[EN] Extensions](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#-english)<br/>
 <br/>
 [Français](#-franÇais)<br/>
-[[FR] Config.json](https://github.com/LeGitHubDeTai/AnimeBack/wiki/config.json)<br/>
-[[FR] Telechager](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Download)<br/>
-[[FR] Extensions](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions)
+[[FR] Config.json](https://github.com/LeGitHubDeTai/AnimeBack/wiki/config.json#-franÇais)<br/>
+[[FR] Telechager](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Download#-franÇais)<br/>
+[[FR] Extensions](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#-franÇais)
