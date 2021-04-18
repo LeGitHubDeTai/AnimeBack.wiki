@@ -2,7 +2,7 @@
 
 ## <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/joypixels/257/flag-united-kingdom_1f1ec-1f1e7.png" width="2%"> ENGLISH
 ### 18/04/2021 18:48
-* Update README.md add badges
+* Update <a href="https://github.com/LeGitHubDeTai/AnimeBack/blob/main/README.md">README.md</a> add badges
 
 ### 16/04/2021 13:27
 * addition of this page.
@@ -11,7 +11,7 @@
 
 ## <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/joypixels/257/flag-france_1f1eb-1f1f7.png" width="2%"> FRANÇAIS
 ### 18/04/2021 18:48
-* Mise à jour README.md ajout des badges
+* Mise à jour <a href="https://github.com/LeGitHubDeTai/AnimeBack/blob/main/README.md">README.md</a> ajout des badges
 
 ### 16/04/2021 13:27
 * ajout de cette page.
