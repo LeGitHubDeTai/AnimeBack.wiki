@@ -1,11 +1,14 @@
 ![GitHub Logo](https://github.com/LeGitHubDeTai/AnimeBack/blob/main/assets/logo%20white2.png?raw=true)
 
 ## <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/joypixels/257/flag-united-kingdom_1f1ec-1f1e7.png" width="2%"> ENGLISH
+### 22/04/2021 12:40
+* Adding new Wallpapers
+
 ### 20/04/2021 18:48
-* Update <a href="https://legithubdetai.github.io/AnimeBack/">WebSite</a> add new screen
+* Update <a href="https://legithubdetai.github.io/AnimeBack/">WebSite</a> adding new screen
 
 ### 18/04/2021 18:48
-* Update <a href="https://github.com/LeGitHubDeTai/AnimeBack/blob/main/README.md">README.md</a> add badges
+* Update <a href="https://github.com/LeGitHubDeTai/AnimeBack/blob/main/README.md">README.md</a> adding badges
 
 ### 16/04/2021 13:27
 * addition of this page.
@@ -13,6 +16,9 @@
 * change of navigation bar
 
 ## <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/joypixels/257/flag-france_1f1eb-1f1f7.png" width="2%"> FRANÇAIS
+### 22/04/2021 12:40
+* Ajout de nouveaux fonds d'écran
+
 ### 20/04/2021 18:48
 * Mise à jour <a href="https://legithubdetai.github.io/AnimeBack/">du site</a> ajout des nouvelles capture d'écrans
 
