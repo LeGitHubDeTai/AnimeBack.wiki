@@ -1,6 +1,9 @@
 ![GitHub Logo](https://github.com/LeGitHubDeTai/AnimeBack/blob/main/assets/logo%20white2.png?raw=true)
 
 ## <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/joypixels/257/flag-united-kingdom_1f1ec-1f1e7.png" width="2%"> ENGLISH
+### 23/04/2021 23:00
+* Adding new extension "Weather Widget"
+
 ### 23/04/2021 08:25
 * Adding <a href="https://github.com/LeGitHubDeTai/AnimeBack/discussions">Discussions</a> section on github
 * Configuring the <a href="https://github.com/LeGitHubDeTai/AnimeBack/discussions">Discussions</a>section on Github
@@ -20,6 +23,9 @@
 * change of navigation bar
 
 ## <img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/joypixels/257/flag-france_1f1eb-1f1f7.png" width="2%"> FRANÇAIS
+### 23/04/2021 23:00
+* Ajout d'une nouvelle extension "Weather Widget"
+
 ### 23/04/2021 08:25
 * Ajout de la section <a href="https://github.com/LeGitHubDeTai/AnimeBack/discussions">Discussions</a>sur github
 * Configuration de la section <a href="https://github.com/LeGitHubDeTai/AnimeBack/discussions">Discussions</a>sur Github
