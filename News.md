@@ -51,7 +51,7 @@
 * Ajout d'une nouvelle extension "Weather Widget"
 
 ### 23/04/2021 08:25
-* Ajout de la section <a href="https://github.com/LeGitHubDeTai/AnimeBack/discussions">Discussions</a>sur github
+* Ajout de la section <a href="https://github.com/LeGitHubDeTai/AnimeBack/discussions">Discussions</a> sur github
 * Configuration de la section <a href="https://github.com/LeGitHubDeTai/AnimeBack/discussions">Discussions</a> sur Github
 
 ### 22/04/2021 12:40
