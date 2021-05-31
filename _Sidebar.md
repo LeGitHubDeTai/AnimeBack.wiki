@@ -4,6 +4,7 @@
 [[EN] Config.json](https://github.com/LeGitHubDeTai/AnimeBack/wiki/config.json#-english)<br/>
 [[EN] Download](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Download#-english)<br/>
 [[EN] Extensions](https://github.com/LeGitHubDeTai/AnimeBack/wiki/Extensions#-english)<br/>
+[[EN] FAQ](https://github.com/LeGitHubDeTai/AnimeBack/wiki/FAQ#-english)<br/>
 <br/>
 [Français](#-franÇais)<br/>
 [[FR] Accueil](https://github.com/LeGitHubDeTai/AnimeBack/wiki/#-franÇais)<br/>
